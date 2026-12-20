@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 外圈存储释放光环 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,26 A28,28 0 1,1 26,54"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- 顶部箭头指示清理释放 -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M54,18 L63,26 L54,34 Z" />
+    <!-- 中心轻盈星芒（象征洁净空间） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 L57.5,49.5 L69,53 L57.5,56.5 L54,68 L50.5,56.5 L39,53 L50.5,49.5 Z" />
+    <!-- 右下角小微光 -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M34,34 L36,39 L41,41 L36,43 L34,48 L32,43 L27,41 L32,39 Z" />
+</vector>

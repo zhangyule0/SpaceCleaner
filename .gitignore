@@ -1,0 +1,30 @@
+# Android Studio and local builds
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Signing and local configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+.env
+.env.*
+
+# Distribution and media
+release/
+*.apk
+*.aab
+video_assets/
+*.mp4
